@@ -84,45 +84,11 @@ Uso la IA a diario con el mismo rigor que cualquier herramienta de ingeniería: 
 
 ## 🎮 Fuera del código
 
-Además de programar, me gusta jugar.
+<div align="center">
 
-<details>
-<summary>🖥️ Mi setup</summary>
+<p>Cuando cierro el editor, abro Steam.</p>
 
-<br>
-
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <h3 align="center">PC de escritorio</h3>
-      <p align="center"><sub>Para jugar, compilar y correr modelos locales</sub></p>
-      <img src="https://img.shields.io/badge/CPU-Ryzen_7_9800X3D_%C2%B7_8C%2F16T-ED1C24?style=for-the-badge&logo=amd&logoColor=white" alt="CPU: Ryzen 7 9800X3D · 8C/16T"><br>
-      <img src="https://img.shields.io/badge/GPU-RTX_3090_FTW3_Ultra_%C2%B7_24_GB-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="GPU: RTX 3090 FTW3 Ultra · 24 GB"><br>
-      <img src="https://img.shields.io/badge/Placa-ROG_Strix_X870--A-000000?style=for-the-badge&logo=asus&logoColor=white" alt="Placa: ROG Strix X870-A"><br>
-      <img src="https://img.shields.io/badge/RAM-64_GB_DDR5_%C2%B7_6200_MT%2Fs-1F2937?style=for-the-badge&logo=hyperx&logoColor=white" alt="RAM: 64 GB DDR5 · 6200 MT/s"><br>
-      <img src="https://img.shields.io/badge/SSD-Samsung_970_PRO_%C2%B7_1_TB-1428A0?style=for-the-badge&logo=samsung&logoColor=white" alt="SSD: Samsung 970 PRO · 1 TB"><br>
-      <img src="https://img.shields.io/badge/Fuente-EVGA_SuperNOVA_850_W_Gold-374151?style=for-the-badge" alt="Fuente: EVGA SuperNOVA 850 W Gold"><br>
-      <img src="https://img.shields.io/badge/Pantallas-3_%C3%97_Xiaomi_27i_Pro_%C2%B7_1440p_180_Hz-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" alt="Pantallas: 3 × Xiaomi 27i Pro · 1440p 180 Hz"><br>
-    </td>
-    <td valign="top" width="50%">
-      <h3 align="center">MacBook Pro</h3>
-      <p align="center"><sub>Para programar en cualquier lugar</sub></p>
-      <img src="https://img.shields.io/badge/Chip-Apple_M5_%C2%B7_10_n%C3%BAcleos-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Chip: Apple M5 · 10 núcleos"><br>
-      <img src="https://img.shields.io/badge/RAM-32_GB_unificada-1F2937?style=for-the-badge" alt="RAM: 32 GB unificada"><br>
-      <img src="https://img.shields.io/badge/SSD-1_TB-374151?style=for-the-badge" alt="SSD: 1 TB"><br>
-      <img src="https://img.shields.io/badge/Pantalla-Liquid_Retina_XDR-6B7280?style=for-the-badge" alt="Pantalla: Liquid Retina XDR"><br>
-    </td>
-  </tr>
-</table>
-
-</details>
-
-<details>
-<summary>🕹️ Lo que juego</summary>
-
-<br>
-
-<p>Mi top 5 por horas jugadas en Steam:</p>
+<h3>🕹️ Lo que más juego</h3>
 
 <table>
   <tr>
@@ -154,9 +120,37 @@ Además de programar, me gusta jugar.
   </tr>
 </table>
 
-[![Steam](https://img.shields.io/badge/Steam-koge97-171A21?style=flat&logo=steam&logoColor=white)](https://steamcommunity.com/id/koge97)
+<a href="https://steamcommunity.com/id/koge97"><img src="https://img.shields.io/badge/Steam-koge97-171A21?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
 
-</details>
+<br><br>
+
+<h3>🖥️ Mi setup</h3>
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h3 align="center">PC de escritorio</h3>
+      <p align="center"><sub>Para jugar, compilar y correr modelos locales</sub></p>
+      <img src="https://img.shields.io/badge/CPU-Ryzen_7_9800X3D_%C2%B7_8C%2F16T-ED1C24?style=for-the-badge&logo=amd&logoColor=white" alt="CPU: Ryzen 7 9800X3D · 8C/16T"><br>
+      <img src="https://img.shields.io/badge/GPU-RTX_3090_FTW3_Ultra_%C2%B7_24_GB-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="GPU: RTX 3090 FTW3 Ultra · 24 GB"><br>
+      <img src="https://img.shields.io/badge/Placa-ROG_Strix_X870--A-000000?style=for-the-badge&logo=asus&logoColor=white" alt="Placa: ROG Strix X870-A"><br>
+      <img src="https://img.shields.io/badge/RAM-64_GB_DDR5_%C2%B7_6200_MT%2Fs-1F2937?style=for-the-badge&logo=hyperx&logoColor=white" alt="RAM: 64 GB DDR5 · 6200 MT/s"><br>
+      <img src="https://img.shields.io/badge/SSD-Samsung_970_PRO_%C2%B7_1_TB-1428A0?style=for-the-badge&logo=samsung&logoColor=white" alt="SSD: Samsung 970 PRO · 1 TB"><br>
+      <img src="https://img.shields.io/badge/Fuente-EVGA_SuperNOVA_850_W_Gold-374151?style=for-the-badge" alt="Fuente: EVGA SuperNOVA 850 W Gold"><br>
+      <img src="https://img.shields.io/badge/Pantallas-3_%C3%97_Xiaomi_27i_Pro_%C2%B7_1440p_180_Hz-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" alt="Pantallas: 3 × Xiaomi 27i Pro · 1440p 180 Hz"><br>
+    </td>
+    <td valign="top" width="50%">
+      <h3 align="center">MacBook Pro</h3>
+      <p align="center"><sub>Para programar en cualquier lugar</sub></p>
+      <img src="https://img.shields.io/badge/Chip-Apple_M5_%C2%B7_10_n%C3%BAcleos-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Chip: Apple M5 · 10 núcleos"><br>
+      <img src="https://img.shields.io/badge/RAM-32_GB_unificada-1F2937?style=for-the-badge" alt="RAM: 32 GB unificada"><br>
+      <img src="https://img.shields.io/badge/SSD-1_TB-374151?style=for-the-badge" alt="SSD: 1 TB"><br>
+      <img src="https://img.shields.io/badge/Pantalla-Liquid_Retina_XDR-6B7280?style=for-the-badge" alt="Pantalla: Liquid Retina XDR"><br>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 ## 📫 Contacto
 
