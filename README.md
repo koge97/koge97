@@ -35,6 +35,7 @@ Uso la IA a diario con el mismo rigor que cualquier herramienta de ingeniería: 
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co)
 [![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)](https://cursor.com)
 [![Codex](badges/codex.svg)](https://openai.com/codex/)
+[![OpenCode](https://img.shields.io/badge/OpenCode-211E1E?style=flat&logo=opencode&logoColor=white)](https://opencode.ai)
 [![Llama](https://img.shields.io/badge/Llama-0467DF?style=flat&logo=meta&logoColor=white)](https://www.llama.com)
 [![Qwen](https://img.shields.io/badge/Qwen-615CED?style=flat&logo=qwen&logoColor=white)](https://qwen.ai)
 
