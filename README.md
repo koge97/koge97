@@ -128,7 +128,7 @@ Uso la IA a diario con el mismo rigor que cualquier herramienta de ingeniería: 
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%">
+    <td align="center" valign="top" width="33%">
       <h3 align="center">PC de escritorio</h3>
       <p align="center"><sub>Para jugar, compilar y correr modelos locales</sub></p>
       <img src="https://img.shields.io/badge/CPU-Ryzen_7_9800X3D_%C2%B7_8C%2F16T-ED1C24?style=for-the-badge&logo=amd&logoColor=white" alt="CPU: Ryzen 7 9800X3D · 8C/16T"><br>
@@ -139,13 +139,22 @@ Uso la IA a diario con el mismo rigor que cualquier herramienta de ingeniería: 
       <img src="https://img.shields.io/badge/Fuente-EVGA_SuperNOVA_850_W_Gold-374151?style=for-the-badge" alt="Fuente: EVGA SuperNOVA 850 W Gold"><br>
       <img src="https://img.shields.io/badge/Pantallas-3_%C3%97_Xiaomi_27i_Pro_%C2%B7_1440p_180_Hz-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" alt="Pantallas: 3 × Xiaomi 27i Pro · 1440p 180 Hz"><br>
     </td>
-    <td align="center" valign="top" width="50%">
+    <td align="center" valign="top" width="33%">
       <h3 align="center">MacBook Pro</h3>
       <p align="center"><sub>Para programar en cualquier lugar</sub></p>
       <img src="https://img.shields.io/badge/Chip-Apple_M5_%C2%B7_10_n%C3%BAcleos-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Chip: Apple M5 · 10 núcleos"><br>
       <img src="https://img.shields.io/badge/RAM-32_GB_unificada-1F2937?style=for-the-badge" alt="RAM: 32 GB unificada"><br>
       <img src="https://img.shields.io/badge/SSD-1_TB-374151?style=for-the-badge" alt="SSD: 1 TB"><br>
       <img src="https://img.shields.io/badge/Pantalla-Liquid_Retina_XDR-6B7280?style=for-the-badge" alt="Pantalla: Liquid Retina XDR"><br>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <h3 align="center">Homelab</h3>
+      <p align="center"><sub>Para probar redes, servicios y despliegues</sub></p>
+      <img src="https://img.shields.io/badge/CPU-Core_i5--8500T_%C2%B7_6C%2F6T-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="CPU: Core i5-8500T · 6C/6T"><br>
+      <img src="https://img.shields.io/badge/RAM-64_GB-1F2937?style=for-the-badge" alt="RAM: 64 GB"><br>
+      <img src="https://img.shields.io/badge/SSD-WD_SN730_NVMe_%C2%B7_512_GB-374151?style=for-the-badge" alt="SSD: WD SN730 NVMe · 512 GB"><br>
+      <img src="https://img.shields.io/badge/Hipervisor-Proxmox_VE_9-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Hipervisor: Proxmox VE 9"><br>
+      <img src="https://img.shields.io/badge/Carga-5_VMs_%C2%B7_5_contenedores_LXC-6B7280?style=for-the-badge" alt="Carga: 5 VMs · 5 contenedores LXC"><br>
     </td>
   </tr>
 </table>
