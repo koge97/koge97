@@ -131,27 +131,27 @@ Uso la IA a diario con el mismo rigor que cualquier herramienta de ingeniería: 
     <td align="center" valign="top" width="33%">
       <h3 align="center">PC de escritorio</h3>
       <p align="center"><sub>Para jugar, compilar y correr modelos locales</sub></p>
-      <img src="https://img.shields.io/badge/CPU-Ryzen_7_9800X3D_%C2%B7_8C%2F16T-ED1C24?style=for-the-badge&logo=amd&logoColor=white" alt="CPU: Ryzen 7 9800X3D · 8C/16T"><br>
-      <img src="https://img.shields.io/badge/GPU-RTX_3090_FTW3_Ultra_%C2%B7_24_GB-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="GPU: RTX 3090 FTW3 Ultra · 24 GB"><br>
-      <img src="https://img.shields.io/badge/Placa-ROG_Strix_X870--A-000000?style=for-the-badge&logo=asus&logoColor=white" alt="Placa: ROG Strix X870-A"><br>
-      <img src="https://img.shields.io/badge/RAM-64_GB_DDR5_%C2%B7_6200_MT%2Fs-1F2937?style=for-the-badge&logo=hyperx&logoColor=white" alt="RAM: 64 GB DDR5 · 6200 MT/s"><br>
-      <img src="https://img.shields.io/badge/Pantallas-3_%C3%97_Xiaomi_27i_Pro_%C2%B7_1440p-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" alt="Pantallas: 3 × Xiaomi 27i Pro · 1440p"><br>
+      <img src="badges/setup/cpu-ryzen-7-9800x3d-8c-16t.svg" alt="CPU: Ryzen 7 9800X3D · 8C/16T" width="350"><br>
+      <img src="badges/setup/gpu-rtx-3090-ftw3-ultra-24-gb.svg" alt="GPU: RTX 3090 FTW3 Ultra · 24 GB" width="350"><br>
+      <img src="badges/setup/placa-rog-strix-x870-a.svg" alt="Placa: ROG Strix X870-A" width="350"><br>
+      <img src="badges/setup/ram-64-gb-ddr5-6200-mt-s.svg" alt="RAM: 64 GB DDR5 · 6200 MT/s" width="350"><br>
+      <img src="badges/setup/pantallas-3-xiaomi-27i-pro-1440p.svg" alt="Pantallas: 3 × Xiaomi 27i Pro · 1440p" width="350"><br>
     </td>
     <td align="center" valign="top" width="33%">
       <h3 align="center">MacBook Pro</h3>
       <p align="center"><sub>Para programar en cualquier lugar</sub></p>
-      <img src="https://img.shields.io/badge/Chip-Apple_M5_%C2%B7_10_n%C3%BAcleos-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Chip: Apple M5 · 10 núcleos"><br>
-      <img src="https://img.shields.io/badge/RAM-32_GB_unificada-1F2937?style=for-the-badge" alt="RAM: 32 GB unificada"><br>
-      <img src="https://img.shields.io/badge/SSD-1_TB-374151?style=for-the-badge" alt="SSD: 1 TB"><br>
-      <img src="https://img.shields.io/badge/Pantalla-Liquid_Retina_XDR-6B7280?style=for-the-badge" alt="Pantalla: Liquid Retina XDR"><br>
+      <img src="badges/setup/chip-apple-m5-10-nucleos.svg" alt="Chip: Apple M5 · 10 núcleos" width="350"><br>
+      <img src="badges/setup/ram-32-gb-unificada.svg" alt="RAM: 32 GB unificada" width="350"><br>
+      <img src="badges/setup/ssd-1-tb.svg" alt="SSD: 1 TB" width="350"><br>
+      <img src="badges/setup/pantalla-liquid-retina-xdr.svg" alt="Pantalla: Liquid Retina XDR" width="350"><br>
     </td>
     <td align="center" valign="top" width="33%">
       <h3 align="center">Homelab</h3>
       <p align="center"><sub>Para probar redes, servicios y despliegues</sub></p>
-      <img src="https://img.shields.io/badge/CPU-Core_i5--8500T_%C2%B7_6C%2F6T-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="CPU: Core i5-8500T · 6C/6T"><br>
-      <img src="https://img.shields.io/badge/RAM-64_GB-1F2937?style=for-the-badge" alt="RAM: 64 GB"><br>
-      <img src="https://img.shields.io/badge/SSD-WD_SN730_NVMe_%C2%B7_512_GB-374151?style=for-the-badge" alt="SSD: WD SN730 NVMe · 512 GB"><br>
-      <img src="https://img.shields.io/badge/Hipervisor-Proxmox_VE_9-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Hipervisor: Proxmox VE 9"><br>
+      <img src="badges/setup/cpu-core-i5-8500t-6c-6t.svg" alt="CPU: Core i5-8500T · 6C/6T" width="350"><br>
+      <img src="badges/setup/ram-64-gb-ddr4-3600-mhz.svg" alt="RAM: 64 GB DDR4 · 3600 MHz" width="350"><br>
+      <img src="badges/setup/ssd-wd-sn730-nvme-512-gb.svg" alt="SSD: WD SN730 NVMe · 512 GB" width="350"><br>
+      <img src="badges/setup/hipervisor-proxmox-ve-9.svg" alt="Hipervisor: Proxmox VE 9" width="350"><br>
     </td>
   </tr>
 </table>
