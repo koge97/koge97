@@ -82,6 +82,38 @@ Uso la IA a diario con el mismo rigor que cualquier herramienta de ingeniería: 
 [![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)](https://grafana.com)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)](https://www.kernel.org)
 
+## 🎮 Fuera del código
+
+Además de programar, me gusta jugar.
+
+<details>
+<summary>🖥️ Mi setup</summary>
+
+<br>
+
+**🎮 PC**
+
+| Componente | Modelo |
+| --- | --- |
+| CPU | AMD Ryzen 7 9800X3D · 8C/16T @ 5.2 GHz |
+| GPU | EVGA RTX 3090 FTW3 Ultra · 24 GB GDDR6X |
+| Placa madre | ASUS ROG Strix X870-A Gaming WiFi |
+| RAM | 64 GB DDR5 HyperX Predator RGB @ 6200 MT/s |
+| Almacenamiento | Samsung 970 PRO NVMe 1 TB |
+| Fuente | EVGA SuperNOVA 850 W 80 Plus Gold |
+| Monitores | 3 × Xiaomi 27i Pro Mini-LED · 1440p @ 180 Hz |
+
+**💻 MacBook Pro**
+
+| Componente | Modelo |
+| --- | --- |
+| Chip | Apple M5 · 10 núcleos |
+| RAM | 32 GB |
+| Almacenamiento | 1 TB SSD |
+| Pantalla | Liquid Retina XDR |
+
+</details>
+
 ## 📫 Contacto
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/manuel-yavar)
