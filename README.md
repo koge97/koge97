@@ -24,6 +24,14 @@ Ingeniero en Informática en Pichilemu, Chile 🌊. Trabajo en el punto donde se
 - **Redes y soporte TI** · 2018 – 2023<br>
   Fibra óptica FTTH con Mundo Pacífico, radioenlaces y seguridad con Sheriff Security, y soporte TI con PC Beach, todo en Pichilemu.
 
+## 🤖 Inteligencia artificial
+
+Integro la IA en mi trabajo diario: desarrollo con agentes como Claude Code, conecto modelos a bases de datos e infraestructura mediante servidores MCP, y ejecuto modelos locales con LM Studio cuando los datos no deben salir de la red.
+
+[![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)](https://www.claude.com/product/claude-code)
+[![MCP](https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white)](https://modelcontextprotocol.io)
+[![LM Studio](https://img.shields.io/badge/LM_Studio-4338CA?style=flat&logo=lmstudio&logoColor=white)](https://lmstudio.ai)
+
 ## 🛠️ Stack
 
 **Redes**
