@@ -131,27 +131,27 @@ Uso la IA a diario con el mismo rigor que cualquier herramienta de ingeniería: 
     <td align="center" valign="top" width="33%">
       <h3 align="center">PC de escritorio</h3>
       <p align="center"><sub>Para jugar, compilar y correr modelos locales</sub></p>
-      <img src="badges/setup/cpu-ryzen-7-9800x3d-8c-16t.svg" alt="CPU: Ryzen 7 9800X3D · 8C/16T" width="350"><br>
-      <img src="badges/setup/gpu-rtx-3090-ftw3-ultra-24-gb.svg" alt="GPU: RTX 3090 FTW3 Ultra · 24 GB" width="350"><br>
-      <img src="badges/setup/placa-rog-strix-x870-a.svg" alt="Placa: ROG Strix X870-A" width="350"><br>
-      <img src="badges/setup/ram-64-gb-ddr5-6200-mt-s.svg" alt="RAM: 64 GB DDR5 · 6200 MT/s" width="350"><br>
-      <img src="badges/setup/pantallas-3-xiaomi-27i-pro-1440p.svg" alt="Pantallas: 3 × Xiaomi 27i Pro · 1440p" width="350"><br>
+      <img src="badges/setup/cpu-ryzen-7-9800x3d-8c-16t.svg" alt="CPU: Ryzen 7 9800X3D · 8C/16T" width="250"><br>
+      <img src="badges/setup/gpu-rtx-3090-ftw3-ultra-24-gb.svg" alt="GPU: RTX 3090 FTW3 Ultra · 24 GB" width="250"><br>
+      <img src="badges/setup/placa-rog-strix-x870-a.svg" alt="Placa: ROG Strix X870-A" width="250"><br>
+      <img src="badges/setup/ram-64-gb-ddr5-6200-mt-s.svg" alt="RAM: 64 GB DDR5 · 6200 MT/s" width="250"><br>
+      <img src="badges/setup/pantallas-3-xiaomi-27i-pro-1440p.svg" alt="Pantallas: 3 × Xiaomi 27i Pro · 1440p" width="250"><br>
     </td>
     <td align="center" valign="top" width="33%">
       <h3 align="center">MacBook Pro</h3>
       <p align="center"><sub>Para programar en cualquier lugar</sub></p>
-      <img src="badges/setup/chip-apple-m5-10-nucleos.svg" alt="Chip: Apple M5 · 10 núcleos" width="350"><br>
-      <img src="badges/setup/ram-32-gb-unificada.svg" alt="RAM: 32 GB unificada" width="350"><br>
-      <img src="badges/setup/ssd-1-tb.svg" alt="SSD: 1 TB" width="350"><br>
-      <img src="badges/setup/pantalla-liquid-retina-xdr.svg" alt="Pantalla: Liquid Retina XDR" width="350"><br>
+      <img src="badges/setup/chip-apple-m5-10-nucleos.svg" alt="Chip: Apple M5 · 10 núcleos" width="250"><br>
+      <img src="badges/setup/ram-32-gb-unificada.svg" alt="RAM: 32 GB unificada" width="250"><br>
+      <img src="badges/setup/ssd-1-tb.svg" alt="SSD: 1 TB" width="250"><br>
+      <img src="badges/setup/pantalla-liquid-retina-xdr.svg" alt="Pantalla: Liquid Retina XDR" width="250"><br>
     </td>
     <td align="center" valign="top" width="33%">
       <h3 align="center">Homelab</h3>
       <p align="center"><sub>Para probar redes, servicios y despliegues</sub></p>
-      <img src="badges/setup/cpu-core-i5-8500t-6c-6t.svg" alt="CPU: Core i5-8500T · 6C/6T" width="350"><br>
-      <img src="badges/setup/ram-64-gb-ddr4-3600-mhz.svg" alt="RAM: 64 GB DDR4 · 3600 MHz" width="350"><br>
-      <img src="badges/setup/ssd-wd-sn730-nvme-512-gb.svg" alt="SSD: WD SN730 NVMe · 512 GB" width="350"><br>
-      <img src="badges/setup/hipervisor-proxmox-ve-9.svg" alt="Hipervisor: Proxmox VE 9" width="350"><br>
+      <img src="badges/setup/cpu-core-i5-8500t-6c-6t.svg" alt="CPU: Core i5-8500T · 6C/6T" width="250"><br>
+      <img src="badges/setup/ram-64-gb-ddr4-3600-mhz.svg" alt="RAM: 64 GB DDR4 · 3600 MHz" width="250"><br>
+      <img src="badges/setup/ssd-wd-sn730-nvme-512-gb.svg" alt="SSD: WD SN730 NVMe · 512 GB" width="250"><br>
+      <img src="badges/setup/hipervisor-proxmox-ve-9.svg" alt="Hipervisor: Proxmox VE 9" width="250"><br>
     </td>
   </tr>
 </table>
