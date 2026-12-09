@@ -19,8 +19,10 @@ Ingeniero en Informática en Pichilemu, Chile 🌊. Trabajo en el punto donde se
 
 - **Desarrollador full-stack**, FurCrew - Santiago Anthro Fest · 2025 – hoy<br>
   Sistema de entradas, hotel y pagos del evento: PayPal, TUU y Webpay, con emisión de documentos tributarios electrónicos (DTE). Corre en Oracle Cloud con autoescalado y balanceo de carga.
+
 - **REDNEXUS** · side project · [rednexus.cl](https://rednexus.cl)<br>
   Servicios TI para empresas y hogares de Pichilemu: redes a medida, levantamientos técnicos, Starlink con respaldo automático y VPN entre sedes.
+
 - **Redes y soporte TI** · 2018 – 2023<br>
   Fibra óptica FTTH con Mundo Pacífico, radioenlaces y seguridad con Sheriff Security, y soporte TI con PC Beach, todo en Pichilemu.
 
