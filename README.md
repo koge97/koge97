@@ -3,7 +3,7 @@
 Ingeniero en Informática en Pichilemu, Chile 🌊. Trabajo en el punto donde se cruzan las redes y el software.
 
 - 🌐 **Redes:** diseño e instalo redes de fibra óptica y radioenlaces, con sedes conectadas de forma segura y respaldo automático de Internet.
-- 💻 **Software:** desarrollo sistemas de venta y pagos, bots y herramientas para automatizar la gestión de redes.
+- 💻 **Software:** desarrollo sistemas de venta y pagos, bots y herramientas de automatización.
 - ☁️ **Infraestructura:** despliego servicios en Oracle Cloud con Docker, autoescalado y balanceo de carga.
 
 ## 🚀 Proyectos
