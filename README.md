@@ -135,9 +135,7 @@ Uso la IA a diario con el mismo rigor que cualquier herramienta de ingeniería: 
       <img src="https://img.shields.io/badge/GPU-RTX_3090_FTW3_Ultra_%C2%B7_24_GB-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="GPU: RTX 3090 FTW3 Ultra · 24 GB"><br>
       <img src="https://img.shields.io/badge/Placa-ROG_Strix_X870--A-000000?style=for-the-badge&logo=asus&logoColor=white" alt="Placa: ROG Strix X870-A"><br>
       <img src="https://img.shields.io/badge/RAM-64_GB_DDR5_%C2%B7_6200_MT%2Fs-1F2937?style=for-the-badge&logo=hyperx&logoColor=white" alt="RAM: 64 GB DDR5 · 6200 MT/s"><br>
-      <img src="https://img.shields.io/badge/SSD-Samsung_970_PRO_%C2%B7_1_TB-1428A0?style=for-the-badge&logo=samsung&logoColor=white" alt="SSD: Samsung 970 PRO · 1 TB"><br>
-      <img src="https://img.shields.io/badge/Fuente-EVGA_SuperNOVA_850_W_Gold-374151?style=for-the-badge" alt="Fuente: EVGA SuperNOVA 850 W Gold"><br>
-      <img src="https://img.shields.io/badge/Pantallas-3_%C3%97_Xiaomi_27i_Pro_%C2%B7_1440p_180_Hz-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" alt="Pantallas: 3 × Xiaomi 27i Pro · 1440p 180 Hz"><br>
+      <img src="https://img.shields.io/badge/Pantallas-3_%C3%97_Xiaomi_27i_Pro_%C2%B7_1440p-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" alt="Pantallas: 3 × Xiaomi 27i Pro · 1440p"><br>
     </td>
     <td align="center" valign="top" width="33%">
       <h3 align="center">MacBook Pro</h3>
@@ -154,7 +152,6 @@ Uso la IA a diario con el mismo rigor que cualquier herramienta de ingeniería: 
       <img src="https://img.shields.io/badge/RAM-64_GB-1F2937?style=for-the-badge" alt="RAM: 64 GB"><br>
       <img src="https://img.shields.io/badge/SSD-WD_SN730_NVMe_%C2%B7_512_GB-374151?style=for-the-badge" alt="SSD: WD SN730 NVMe · 512 GB"><br>
       <img src="https://img.shields.io/badge/Hipervisor-Proxmox_VE_9-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Hipervisor: Proxmox VE 9"><br>
-      <img src="https://img.shields.io/badge/Carga-5_VMs_%C2%B7_5_contenedores_LXC-6B7280?style=for-the-badge" alt="Carga: 5 VMs · 5 contenedores LXC"><br>
     </td>
   </tr>
 </table>
