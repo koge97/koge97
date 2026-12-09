@@ -125,28 +125,28 @@ Además de programar, me gusta jugar.
   <tr>
     <td align="center" width="20%">
       <a href="https://store.steampowered.com/app/553850/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/553850/library_600x900.jpg" alt="HELLDIVERS™ 2" width="130"></a><br>
-      🥇 <b>HELLDIVERS™ 2</b><br>
-      <sub>⏱️ 526 h</sub>
+      <b>HELLDIVERS™ 2</b><br>
+      <sub>526 h</sub>
     </td>
     <td align="center" width="20%">
       <a href="https://store.steampowered.com/app/4000/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/4000/library_600x900.jpg" alt="Garry's Mod" width="130"></a><br>
-      🥈 <b>Garry's Mod</b><br>
-      <sub>⏱️ 307 h</sub>
+      <b>Garry's Mod</b><br>
+      <sub>307 h</sub>
     </td>
     <td align="center" width="20%">
       <a href="https://store.steampowered.com/app/271590/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/271590/library_600x900.jpg" alt="Grand Theft Auto V" width="130"></a><br>
-      🥉 <b>Grand Theft Auto V</b><br>
-      <sub>⏱️ 306 h</sub>
+      <b>Grand Theft Auto V</b><br>
+      <sub>306 h</sub>
     </td>
     <td align="center" width="20%">
       <a href="https://store.steampowered.com/app/1966720/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1966720/library_600x900.jpg" alt="Lethal Company" width="130"></a><br>
-      4️⃣ <b>Lethal Company</b><br>
-      <sub>⏱️ 208 h</sub>
+      <b>Lethal Company</b><br>
+      <sub>208 h</sub>
     </td>
     <td align="center" width="20%">
       <a href="https://store.steampowered.com/app/739630/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/739630/library_600x900.jpg" alt="Phasmophobia" width="130"></a><br>
-      5️⃣ <b>Phasmophobia</b><br>
-      <sub>⏱️ 171 h</sub>
+      <b>Phasmophobia</b><br>
+      <sub>171 h</sub>
     </td>
   </tr>
 </table>
