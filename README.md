@@ -91,26 +91,29 @@ Además de programar, me gusta jugar.
 
 <br>
 
-**🎮 PC**
-
-| Componente | Modelo |
-| --- | --- |
-| CPU | AMD Ryzen 7 9800X3D · 8C/16T @ 5.2 GHz |
-| GPU | EVGA RTX 3090 FTW3 Ultra · 24 GB GDDR6X |
-| Placa madre | ASUS ROG Strix X870-A Gaming WiFi |
-| RAM | 64 GB DDR5 HyperX Predator RGB @ 6200 MT/s |
-| Almacenamiento | Samsung 970 PRO NVMe 1 TB |
-| Fuente | EVGA SuperNOVA 850 W 80 Plus Gold |
-| Monitores | 3 × Xiaomi 27i Pro Mini-LED · 1440p @ 180 Hz |
-
-**💻 MacBook Pro**
-
-| Componente | Modelo |
-| --- | --- |
-| Chip | Apple M5 · 10 núcleos |
-| RAM | 32 GB |
-| Almacenamiento | 1 TB SSD |
-| Pantalla | Liquid Retina XDR |
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h3 align="center">PC de escritorio</h3>
+      <p align="center"><sub>Para jugar, compilar y correr modelos locales</sub></p>
+      <img src="https://img.shields.io/badge/CPU-Ryzen_7_9800X3D_%C2%B7_8C%2F16T-ED1C24?style=for-the-badge&logo=amd&logoColor=white" alt="CPU: Ryzen 7 9800X3D · 8C/16T"><br>
+      <img src="https://img.shields.io/badge/GPU-RTX_3090_FTW3_Ultra_%C2%B7_24_GB-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="GPU: RTX 3090 FTW3 Ultra · 24 GB"><br>
+      <img src="https://img.shields.io/badge/Placa-ROG_Strix_X870--A-000000?style=for-the-badge&logo=asus&logoColor=white" alt="Placa: ROG Strix X870-A"><br>
+      <img src="https://img.shields.io/badge/RAM-64_GB_DDR5_%C2%B7_6200_MT%2Fs-1F2937?style=for-the-badge&logo=hyperx&logoColor=white" alt="RAM: 64 GB DDR5 · 6200 MT/s"><br>
+      <img src="https://img.shields.io/badge/SSD-Samsung_970_PRO_%C2%B7_1_TB-1428A0?style=for-the-badge&logo=samsung&logoColor=white" alt="SSD: Samsung 970 PRO · 1 TB"><br>
+      <img src="https://img.shields.io/badge/Fuente-EVGA_SuperNOVA_850_W_Gold-374151?style=for-the-badge" alt="Fuente: EVGA SuperNOVA 850 W Gold"><br>
+      <img src="https://img.shields.io/badge/Pantallas-3_%C3%97_Xiaomi_27i_Pro_%C2%B7_1440p_180_Hz-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" alt="Pantallas: 3 × Xiaomi 27i Pro · 1440p 180 Hz"><br>
+    </td>
+    <td valign="top" width="50%">
+      <h3 align="center">MacBook Pro</h3>
+      <p align="center"><sub>Para programar en cualquier lugar</sub></p>
+      <img src="https://img.shields.io/badge/Chip-Apple_M5_%C2%B7_10_n%C3%BAcleos-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Chip: Apple M5 · 10 núcleos"><br>
+      <img src="https://img.shields.io/badge/RAM-32_GB_unificada-1F2937?style=for-the-badge" alt="RAM: 32 GB unificada"><br>
+      <img src="https://img.shields.io/badge/SSD-1_TB-374151?style=for-the-badge" alt="SSD: 1 TB"><br>
+      <img src="https://img.shields.io/badge/Pantalla-Liquid_Retina_XDR-6B7280?style=for-the-badge" alt="Pantalla: Liquid Retina XDR"><br>
+    </td>
+  </tr>
+</table>
 
 </details>
 
