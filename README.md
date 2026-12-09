@@ -56,6 +56,7 @@ Ingeniero en Informática en Pichilemu, Chile 🌊. Trabajo en el punto donde se
 ![Portainer](https://img.shields.io/badge/Portainer-13BEF9?style=flat&logo=portainer&logoColor=white)
 ![Coolify](https://img.shields.io/badge/Coolify-6B16ED?style=flat&logo=coolify&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox_VE-E57000?style=flat&logo=proxmox&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607078?style=flat&logo=vmware&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
 ## 📫 Contacto
