@@ -10,7 +10,7 @@ Ingeniero en Informática en Pichilemu, Chile 🌊. Trabajo en el punto donde se
 
 | Proyecto | Descripción |
 | --- | --- |
-| SAFE 2027 | Plataforma de entradas, reservas de hotel y pagos para Santiago Anthro Fest 2027. |
+| SAFE | Plataforma de entradas, reservas de hotel y pagos de Santiago Anthro Fest, desde 2025. |
 | [RouterOS Toolkit](https://koge97.github.io/mikrotik-tools/) | 65 generadores y 290 scripts listos para usar en routers MikroTik: balanceo de carga, failover, WireGuard, firewall y más. Funciona en el navegador. |
 | [posnexus.cl](https://posnexus.cl) | Sistema de punto de venta para comercios. |
 | WatchTower | Bot de moderación para grupos de Telegram, escrito en Go. |
