@@ -119,7 +119,11 @@ Además de programar, me gusta jugar.
 
 <br>
 
-- **HELLDIVERS™ 2** · mi favorito, con más de 520 horas.
+1. **HELLDIVERS™ 2** · 526 h
+2. **Garry's Mod** · 307 h
+3. **Grand Theft Auto V** · 306 h
+4. **Lethal Company** · 208 h
+5. **Phasmophobia** · 171 h
 
 [![Steam](https://img.shields.io/badge/Steam-koge97-171A21?style=flat&logo=steam&logoColor=white)](https://steamcommunity.com/id/koge97)
 
