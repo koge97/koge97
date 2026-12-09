@@ -26,7 +26,7 @@ Ingeniero en Informática en Pichilemu, Chile 🌊. Trabajo en el punto donde se
 
 ## 🤖 Inteligencia artificial
 
-Integro la IA en mi trabajo diario: desarrollo con agentes como Claude Code, conecto modelos a bases de datos e infraestructura mediante servidores MCP, y ejecuto modelos locales como Llama y Qwen con LM Studio u Ollama cuando los datos no deben salir de la red.
+Uso la IA a diario con el mismo rigor que cualquier herramienta de ingeniería: specs, tests y revisión antes que velocidad. Trabajo con agentes como Claude Code, servidores MCP conectados a datos e infraestructura, y modelos locales como Llama y Qwen cuando los datos no deben salir de la red.
 
 [![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)](https://www.claude.com/product/claude-code)
 [![MCP](https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white)](https://modelcontextprotocol.io)
