@@ -26,11 +26,17 @@ Ingeniero en Informática en Pichilemu, Chile 🌊. Trabajo en el punto donde se
 
 ## 🤖 Inteligencia artificial
 
-Integro la IA en mi trabajo diario: desarrollo con agentes como Claude Code, conecto modelos a bases de datos e infraestructura mediante servidores MCP, y ejecuto modelos locales con LM Studio cuando los datos no deben salir de la red.
+Integro la IA en mi trabajo diario: desarrollo con agentes como Claude Code, conecto modelos a bases de datos e infraestructura mediante servidores MCP, y ejecuto modelos locales como Llama y Qwen con LM Studio u Ollama cuando los datos no deben salir de la red.
 
 [![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)](https://www.claude.com/product/claude-code)
 [![MCP](https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white)](https://modelcontextprotocol.io)
 [![LM Studio](https://img.shields.io/badge/LM_Studio-4338CA?style=flat&logo=lmstudio&logoColor=white)](https://lmstudio.ai)
+[![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)](https://ollama.com)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co)
+[![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)](https://cursor.com)
+[![ChatGPT](badges/chatgpt.svg)](https://chatgpt.com)
+[![Llama](https://img.shields.io/badge/Llama-0467DF?style=flat&logo=meta&logoColor=white)](https://www.llama.com)
+[![Qwen](https://img.shields.io/badge/Qwen-615CED?style=flat&logo=qwen&logoColor=white)](https://qwen.ai)
 
 ## 🛠️ Stack
 
